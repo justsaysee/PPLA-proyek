@@ -1,0 +1,5 @@
+Options -Indexes
+<FilesMatch "\.(sql|ini|log|sh|md)$|^db\.php$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>

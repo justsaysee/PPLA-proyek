@@ -1,0 +1,2 @@
+File ini digunakan untuk demo File Inclusion (LFI).
+Jika Anda bisa membaca file ini melalui parameter ?file=, berarti aplikasi rentan LFI.
